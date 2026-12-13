@@ -105,3 +105,23 @@ plt.tight_layout()
 plt.show()
 
 print("\nFinOpsFlow Dashboard Generated!")
+
+# Cloud Budget Monitoring System
+
+monthly_budget = 10000
+
+print("\n===== CLOUD BUDGET MONITORING =====")
+
+print("Monthly Cloud Budget: Rs.", monthly_budget)
+
+for month, expense in monthly_expenses.items():
+
+    if expense > monthly_budget:
+        print(month, ": Budget Exceeded by Rs.",
+              expense - monthly_budget)
+
+    else:
+        print(month, ": Within Budget. Remaining Rs.",
+              monthly_budget - expense)
+
+print("\nBudget monitoring completed!")
