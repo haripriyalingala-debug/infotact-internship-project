@@ -148,3 +148,32 @@ print("Predicted May Expense: Rs.",
       round(next_month_forecast, 2))
 
 print("\nCloud cost forecasting completed!")
+
+# Cloud Expense Report Generation
+
+print("\n===== CLOUD EXPENSE REPORT =====")
+
+highest_service = max(
+    cloud_services, key=lambda x: x["cost"]
+)
+
+lowest_service = min(
+    cloud_services, key=lambda x: x["cost"]
+)
+
+print("Total Cloud Expense: Rs.", total_cost)
+
+print("Highest Cost Service:",
+      highest_service["service"],
+      "- Rs.", highest_service["cost"])
+
+print("Lowest Cost Service:",
+      lowest_service["service"],
+      "- Rs.", lowest_service["cost"])
+
+print("Number of Cloud Services:",
+      len(cloud_services))
+
+print("Monthly Budget: Rs.", monthly_budget)
+
+print("\n===== REPORT COMPLETED =====")
