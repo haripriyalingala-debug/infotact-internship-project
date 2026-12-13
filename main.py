@@ -125,3 +125,26 @@ for month, expense in monthly_expenses.items():
               monthly_budget - expense)
 
 print("\nBudget monitoring completed!")
+
+
+# Cloud Cost Forecasting
+
+print("\n===== CLOUD COST FORECASTING =====")
+
+expense_values = list(monthly_expenses.values())
+
+average_increase = (
+    expense_values[-1] - expense_values[0]
+) / (len(expense_values) - 1)
+
+next_month_forecast = (
+    expense_values[-1] + average_increase
+)
+
+print("Average Monthly Increase: Rs.",
+      round(average_increase, 2))
+
+print("Predicted May Expense: Rs.",
+      round(next_month_forecast, 2))
+
+print("\nCloud cost forecasting completed!")
